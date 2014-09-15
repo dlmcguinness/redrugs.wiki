@@ -68,7 +68,7 @@ If you typed
 
     `gearbox serve --debug`
 
-and you see problems like 'pkg_resources.DistributionNotFound: XXX', you need to install the xxx package. Rui has went through this instruction on 7/14/2014, and found that one need to install the following packages between the above Step j.1 and Step k. They are:
+and you see problems like 'pkg_resources.DistributionNotFound: XXX', you need to install the xxx package. Rui has went through this instruction on 7/14/2014, and found that one need to install the following packages between the above Step j and Step k. They are:
 
 `pip install pytidylib`
 `pip install python-dateutil`
