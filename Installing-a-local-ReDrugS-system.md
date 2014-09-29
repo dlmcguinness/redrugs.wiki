@@ -40,26 +40,26 @@ h) under melagrid/redrugs directory, run
 
 It's should be successful. If not, please contact [Rui Yan](http://tw.rpi.edu/web/person/RuiYan)
 
-h) install the following dependencies
+i) install the following dependencies
 
     `pip install pylons`
     `pip install webhelpers`
     `pip install gearbox`
     `pip install Werkzeug`
 
-i) in your terminal type:
+j) in your terminal type:
 
     `sudo apt-get install libtidy-dev`
 
-j) change your listening port by opening development.ini file under melagrid/redrugs if necessary (the default port is 8080 in development.ini, but if this port is occupied by others (like tomcat, etc), you can change the port manually to others, Rui changed it into 8085
+k) change your listening port by opening development.ini file under melagrid/redrugs if necessary (the default port is 8080 in development.ini, but if this port is occupied by others (like tomcat, etc), you can change the port manually to others, Rui changed it into 8085
 
-k) in your terminal run:
+l) in your terminal run:
 
     `gearbox serve --debug`
 
 You will see in your terminal that it's running
 
-l) open your browser, type "localhost:8085/redrugs" , you will see that it's running (8085 is the port, you can change it according to step j)
+m) open your browser, type "localhost:8085/redrugs" , you will see that it's running (8085 is the port, you can change it according to step j)
 
 Then, you are good to go!
 
