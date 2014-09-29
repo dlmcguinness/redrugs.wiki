@@ -12,29 +12,29 @@ a) go to this link and hit the download zip at the right bottom corner, save thi
 
 b) unzip "redrugs.zip" file into any directory you like (Rui unzipped this file under ~/Desktop/ )
 
-c) (ignore this if you have already installed virtualenv) install virtualenv : a good reference is here and here. You can open up your terminal and type
+c) download this [rdflib file](https://www.dropbox.com/s/9zl21lum33axx0p/rdflib.tgz), unzip it under any directory you like (Rui unzipped this file under ~/Desktop/ )
+
+d) (ignore this if you have already installed virtualenv) install virtualenv : a good reference is here and here. You can open up your terminal and type
 
     `sudo easy_install virtualenv`
 
-d) the redrugs directory already has a virtualenv folder. Try to activate this virtualenv: type in your terminal the following commands
+e) create a virtualenv folder called venv: assume you are under ~/Desktop/ directory, you can open up the terminal and type
+
+    'virtualenv --no-site-packages venv'
+
+so that venv folder is created under ~/Desktop/venv
+
+f) Try to activate this virtualenv: type in your terminal the following commands
 
     `cd venv/`
     `source bin/activate`
 
-If this does not work go to step f. Otherwise proceed to step g.
-
-e) delete the original venv folder then create another virtualenv folder called venv: assuming you are under ~/Desktop/ directory, you can open up the terminal and type
-
-    `virtualenv --no-site-packages venv`
-
-so that venv folder is created under ~/Desktop/venv
-
-f) install rdflib: type the following command in your terminal
+g) install rdflib: type the following command in your terminal
 
     `cd rdflib`
     `python setup.py install`
 
-g) under melagrid/redrugs directory, run
+h) under melagrid/redrugs directory, run
 
     `python setup.py develop`
 
