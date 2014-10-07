@@ -2,76 +2,50 @@
 
 ### 1. Running Environment:
 
-Rui is running ReDrugs system on Ubuntu-12.04.4-desktop-i386 in VMware, you can use any other system, but please keep in mind that the command lines used in this how-to is only Ubuntu-like OS specific
+Rui is running the ReDrugs system on Ubuntu-12.04.4-desktop-i386 in VMware. You can use any other system, but please keep in mind that the command lines used in this how-to is only Ubuntu-like OS specific
 
-Clean install the Ubuntu in your virtual machine, nothing dependencies needed before you set up the running environment by following this how-to
+Clean install Ubuntu in your virtual machine, no dependencies are needed before you set up the running environment by following this how-to.
 
 ### 2. System configuration:
 
-a) go to this link and hit the download zip at the right bottom corner, save this zip file into any your local directory (Rui saved this file in ~/Downloads/)
+a) go to the [main page](https://github.com/dlmcguinness/redrugs) and download the zip into any your local directory
 
-b) unzip "redrugs.zip" file into any directory you like (Rui unzipped this file under ~/Desktop/ )
+b) unzip "redrugs.zip" file into any directory you like.  
 
-c) download this [rdflib file](https://www.dropbox.com/s/9zl21lum33axx0p/rdflib.tgz), unzip it under any directory you like (Rui unzipped this file under ~/Desktop/ )
+c) (ignore this if you have already installed virtualenv) install virtualenv : open up your terminal and type
 
-d) (ignore this if you have already installed virtualenv) install virtualenv : a good reference is here and here. You can open up your terminal and type
+    sudo easy_install virtualenv
 
-    `sudo easy_install virtualenv`
+d) open up your terminal and navigate to the redrugs folder. Enter the following command to create a virtual environment folder called venv, install dependencies, and activate the virtual environment:
 
-e) create a virtualenv folder called venv: assume you are under ~/Desktop/ directory, you can open up the terminal and type
+    virtualenv venv
+    venv/bin/pip install tg.devtools
+    source venv/bin/activate
+   
+e) Next, navigate back to the redrugs folder and run the following commands:
 
-    'virtualenv --no-site-packages venv'
+    python setup.py develop
+    pip install -e .
 
-so that venv folder is created under ~/Desktop/venv
+* You may need to install numpy manually if you get an error with installing numpy: 
 
-f) Try to activate this virtualenv: type in your terminal the following commands
+        pip install numpy
 
-    `cd venv/`
-    `source bin/activate`
+It's should be successful. If not, submit an issue.
 
-g) install rdflib: type the following command in your terminal
+k) change your listening port by opening development.ini file if necessary (the default port is 8085 in development.ini).
 
-    `cd rdflib`
-    `python setup.py install`
+l) The start the gearbox http server, type the follow command:
 
-h) under melagrid/redrugs directory, run
+    gearbox serve
 
-    `python setup.py develop`
+While developing you may want the server to reload after changes in package files (or its dependencies) are saved. This can be achieved easily by adding the --reload option::
 
-It's should be successful. If not, please contact [Rui Yan](http://tw.rpi.edu/web/person/RuiYan)
-
-i) install the following dependencies
-
-    `pip install pylons`
-    `pip install webhelpers`
-    `pip install gearbox`
-    `pip install Werkzeug`
-
-j) in your terminal type:
-
-    `sudo apt-get install libtidy-dev`
-
-k) change your listening port by opening development.ini file under melagrid/redrugs if necessary (the default port is 8080 in development.ini, but if this port is occupied by others (like tomcat, etc), you can change the port manually to others, Rui changed it into 8085
-
-l) in your terminal run:
-
-    `gearbox serve --debug`
+    gearbox serve --reload 
 
 You will see in your terminal that it's running
 
-m) open your browser, type "localhost:8085/redrugs" , you will see that it's running (8085 is the port, you can change it according to step j)
+m) open your browser, type "localhost:8085/redrugs" , you will see that it's running (8085 is the port)
+Then, you are good to go! 
 
-Then, you are good to go!
-
-Trouble shooting:
-If you typed
-
-    `gearbox serve --debug`
-
-and you see problems like 'pkg_resources.DistributionNotFound: XXX', you need to install the xxx package. Rui has went through this instruction on 7/14/2014, and found that one need to install the following packages between the above Step j and Step k. They are:
-
-`pip install pytidylib`
-`pip install python-dateutil`
-`pip install tw2.core`
-`pip install transaction`
-`pip install crank`
+To start the system again, you must activate your venv folder and use the gearbox serve command. 
