@@ -57,6 +57,6 @@ a) If you are trying to install ReDrugS on system on Mac OSX, you may run into t
     `pip install scipy`
 
 b) If you run into the error "don't know how to compile Fortran code on platform 'posix' error: Setup script exited with error: library dfftpack has Fortran sources but no Fortran compiler found", please execute the command:    
-    `brew install gcc`
+    `brew install gcc`    
 These commands should be executed before the command:    
     `python setup.py develop`
