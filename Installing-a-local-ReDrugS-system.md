@@ -27,11 +27,12 @@ e) Next, navigate back to the redrugs folder and run the following commands:
     python setup.py develop
     pip install -e .
 
-* You may need to install numpy manually if you get an error with installing numpy: 
+* You may need to install numpy and the C complier manually if you get an error with installing numpy: 
 
         pip install numpy
+        sudo apt-get install gfortran libopenblas-dev liblapack-dev
 
-It's should be successful. If not, submit an issue.
+It's should be successful (but there may be an error with blas. If not, submit an issue.
 
 k) change your listening port by opening development.ini file if necessary (the default port is 8085 in development.ini).
 
