@@ -29,6 +29,7 @@ e) Next, navigate back to the redrugs folder and run the following commands:
 
 * You may need to install numpy and the C complier manually if you get an error with installing numpy: 
 
+        sudo apt-get install python-pip python-dev build-essential
         pip install numpy
         sudo apt-get install gfortran libopenblas-dev liblapack-dev
 
