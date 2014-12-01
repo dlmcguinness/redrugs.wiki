@@ -1,5 +1,7 @@
 # How to run ReDrugs systems on your local virtual machine:
 
+an older version of system installation with troubleshooting: http://tw.rpi.edu/web/redrugs_demo
+
 ### 1. Running Environment:
 
 Rui is running the ReDrugs system on Ubuntu-12.04.4-desktop-i386 in VMware. You can use any other system, but please keep in mind that the command lines used in this how-to is only Ubuntu-like OS specific
