@@ -1,6 +1,6 @@
 # How to run ReDrugs systems on your local virtual machine:
 
-an older version of system installation with troubleshooting: http://tw.rpi.edu/web/redrugs_demo
+an updated version of system installation with troubleshooting: http://tw.rpi.edu/web/redrugs_doc
 
 ### 1. Running Environment:
 
