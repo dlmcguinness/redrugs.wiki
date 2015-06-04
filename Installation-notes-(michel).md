@@ -42,3 +42,9 @@
 
  `gearbox serve`
 
+7. Setup the remote SPARQL endpoint. Should be a blazegraph installation
+
+ `nano model/__init__.py`
+
+ `edit the endpoint`
+
